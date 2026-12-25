@@ -48,7 +48,7 @@
     "prettier": "3.10.3",
     "sass": "1.109.0",
     "sass-loader": "16.0.8",
-    "webpack": "5.113.0"
+    "webpack": "5.114.4"
   },
   "engines": {
     "node": ">=14"
